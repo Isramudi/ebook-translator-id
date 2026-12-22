@@ -1,0 +1,8 @@
+pymupdf>=1.24.0
+beautifulsoup4>=4.12.0
+
+# Opsional: aktifkan hanya jika ingin memakai AI Visual Layout Detector (--visual)
+# onnxruntime>=1.17.0
+# opencv-python-headless>=4.9.0
+# numpy>=1.26.0
+# onnx>=1.15.0

@@ -1,0 +1,34 @@
+# Environment variables & secrets (JANGAN pernah commit .env ke GitHub!)
+.env
+.env.*
+!.env.example
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Backup & editor files
+*.bak
+*.swp
+*~
+.vscode/
+.idea/
+
+# Dokumen buku, hasil terjemahan, dan cache progres
+*.pdf
+*.epub
+*.docx
+*.odt
+*.rtf
+*.fb2
+*.mobi
+*.xps
+*.cbz
+*- cache_terjemahan.json
+*- cache_terjemahan.json.*
